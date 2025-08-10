@@ -5,6 +5,8 @@ import { Commune } from '../../models/commune.model';
 import { Classe } from '../../models/classe.model';
 import { Ligne } from '../../models/ligne.model';
 import { CommonModule } from '@angular/common';
+import { MapTrajetComponent } from '../map-trajet/map-trajet';
+
 
 type PrixForm = {
   ligne: FormControl<string | null>;
@@ -17,7 +19,7 @@ type PrixForm = {
 @Component({
   selector: 'app-ticket-selector',
   templateUrl: './ticket-selector.html',
-  imports: [CommonModule, ReactiveFormsModule],
+  imports: [CommonModule, ReactiveFormsModule, MapTrajetComponent],
   standalone: true
 })
 export class TicketSelectorComponent implements OnInit {
@@ -40,6 +42,20 @@ export class TicketSelectorComponent implements OnInit {
       horaire: this.fb.control<string | null>(null),
     });
   }
+
+  get coordsVilles(): Record<string, [number, number]> {
+    // Construit dynamiquement depuis this.communes
+    const map: Record<string, [number, number]> = {};
+    for (const c of this.communes) {
+      if (!c?.Nom || !c?.Coordonnees) continue;
+      const parts = c.Coordonnees.split(',').map(Number);
+      if (parts.length !== 2 || Number.isNaN(parts[0]) || Number.isNaN(parts[1])) continue;
+      const [lat, lon] = parts as [number, number];
+      map[c.Nom] = [lat, lon];
+    }
+    return map;
+  }
+
 
   /**
    * Normalizes a name by removing accents, apostrophes, and converting to lowercase.

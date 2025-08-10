@@ -105,4 +105,12 @@
       </li>
     </ul>
   </div>
+
+  <app-map-trajet
+    *ngIf="form.value.depart && form.value.arrivee"
+    [depart]="form.value.depart"
+    [arrivee]="form.value.arrivee"
+    [coordsVilles]="coordsVilles">
+  </app-map-trajet>
+
 </div>
