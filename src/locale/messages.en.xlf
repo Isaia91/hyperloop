@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="fr-FR" target-language="en" datatype="plaintext" original="ng2.template">
+    <body>
+      <trans-unit id="5970972528338540583" datatype="html">
+        <source>Prix/km :</source>
+        <target>Price/km:</target>
+      </trans-unit>
+
+      <trans-unit id="3305925175259244941" datatype="html">
+        <source> Exemple Nouméa → Pouembout : <x id="INTERPOLATION" equiv-text="{{ classe.prix_exemple_Noumea_Pouembout | currency:&apos;XPF&apos;:&apos;code&apos;:&apos;1.0-0&apos; }}"/> </source>
+        <target>Example Nouméa → Pouembout: <x id="INTERPOLATION"/></target>
+        <note priority="1" from="description">Example price between two cities</note>
+      </trans-unit>
+
+      <trans-unit id="5833278047211542165" datatype="html">
+        <source>Hyperloop NC</source>
+        <target>Hyperloop NC</target>
+        <note priority="1" from="description">App name heading</note>
+      </trans-unit>
+
+      <trans-unit id="7047362042907329729" datatype="html">
+        <source> Une révolution en marche entre la Grande Terre et les Îles ! </source>
+        <target>A revolution underway between the Mainland and the Islands!</target>
+        <note priority="1" from="description">Home: tagline</note>
+      </trans-unit>
+
+      <trans-unit id="677757181288160382" datatype="html">
+        <source>Trajets &amp; Horaires</source>
+        <target>Routes &amp; Timetables</target>
+        <note priority="1" from="description">Routes and schedules</note>
+        <note priority="1" from="meaning">Home section title</note>
+      </trans-unit>
+
+      <trans-unit id="3899931687094238705" datatype="html">
+        <source> Consultez les horaires de départ et les trajets disponibles pour chaque ville. </source>
+        <target>Check departure times and available routes for each city.</target>
+        <note priority="1" from="description">Check departures and routes</note>
+        <note priority="1" from="meaning">Home section text</note>
+      </trans-unit>
+
+      <trans-unit id="5520615702045024302" datatype="html">
+        <source>Classes &amp; Tarifs</source>
+        <target>Classes &amp; Fares</target>
+        <note priority="1" from="description">Classes and fares</note>
+        <note priority="1" from="meaning">Home section title</note>
+      </trans-unit>
+
+      <trans-unit id="3654861399310362520" datatype="html">
+        <source> Comparez les classes de voyage et découvrez les tarifs selon votre itinéraire. </source>
+        <target>Compare travel classes and discover fares for your itinerary.</target>
+        <note priority="1" from="description">Compare classes and fares</note>
+        <note priority="1" from="meaning">Home section text</note>
+      </trans-unit>
+
+      <trans-unit id="6151296714522530560" datatype="html">
+        <source>Tourisme &amp; Accessibilité</source>
+        <target>Tourism &amp; Accessibility</target>
+        <note priority="1" from="description">Tourism and accessibility</note>
+        <note priority="1" from="meaning">Home section title</note>
+      </trans-unit>
+
+      <trans-unit id="5438885952646127928" datatype="html">
+        <source> Ouverture au tourisme avec une interface multilingue (i18n). </source>
+        <target>Opening to tourism with a multilingual interface (i18n).</target>
+        <note priority="1" from="description">Multilingual interface</note>
+        <note priority="1" from="meaning">Home section text</note>
+      </trans-unit>
+
+      <trans-unit id="4396761220441769284" datatype="html">
+        <source> Explorer les lignes </source>
+        <target>Explore the lines</target>
+        <note priority="1" from="description">Explore lines button</note>
+        <note priority="1" from="meaning">CTA</note>
+      </trans-unit>
+
+      <trans-unit id="1990962171792346520" datatype="html">
+        <source>Lignes de transport</source>
+        <target>Transport lines</target>
+      </trans-unit>
+
+      <trans-unit id="1739169891626859018" datatype="html">
+        <source>Horaires :</source>
+        <target>Schedules:</target>
+      </trans-unit>
+
+      <trans-unit id="8198365683904875580" datatype="html">
+        <source>Jours :</source>
+        <target>Days:</target>
+      </trans-unit>
+
+      <trans-unit id="6373435636850842520" datatype="html">
+        <source>Hyperloop</source>
+        <target>Hyperloop</target>
+      </trans-unit>
+
+      <trans-unit id="8255834268347738766" datatype="html">
+        <source>Toggle navigation</source>
+        <target>Toggle navigation</target>
+      </trans-unit>
+
+      <trans-unit id="3476583629594890489" datatype="html">
+        <source>Accueil</source>
+        <target>Home</target>
+      </trans-unit>
+
+      <trans-unit id="2172916049188100646" datatype="html">
+        <source>Classes et tarifs</source>
+        <target>Classes and fares</target>
+      </trans-unit>
+
+      <trans-unit id="3786791760096280412" datatype="html">
+        <source>Ligne</source>
+        <target>Line</target>
+      </trans-unit>
+
+      <trans-unit id="2097731515016603806" datatype="html">
+        <source>Ticket</source>
+        <target>Ticket</target>
+      </trans-unit>
+
+      <trans-unit id="1790610882915957030" datatype="html">
+        <source>-- Choisir une ligne --</source>
+        <target>-- Choose a line --</target>
+      </trans-unit>
+
+      <trans-unit id="5474270187616223912" datatype="html">
+        <source>Ville de départ</source>
+        <target>Departure city</target>
+      </trans-unit>
+
+      <trans-unit id="1770234099498351272" datatype="html">
+        <source>-- Choisir une ville --</source>
+        <target>-- Choose a city --</target>
+      </trans-unit>
+
+      <trans-unit id="4444026857606812494" datatype="html">
+        <source>Ville d&apos;arrivée</source>
+        <target>Arrival city</target>
+      </trans-unit>
+
+      <trans-unit id="4068343451494843053" datatype="html">
+        <source>Classe</source>
+        <target>Class</target>
+      </trans-unit>
+
+      <trans-unit id="3981912511800683694" datatype="html">
+        <source>-- Choisir une classe --</source>
+        <target>-- Choose a class --</target>
+      </trans-unit>
+
+      <trans-unit id="3973931101896534797" datatype="html">
+        <source>Date</source>
+        <target>Date</target>
+      </trans-unit>
+
+      <trans-unit id="547958692821484374" datatype="html">
+        <source>Heure de départ</source>
+        <target>Departure time</target>
+      </trans-unit>
+
+      <trans-unit id="3779167873079596627" datatype="html">
+        <source>-- Choisir un horaire --</source>
+        <target>-- Choose a time --</target>
+      </trans-unit>
+
+      <trans-unit id="4032018221184192719" datatype="html">
+        <source> Prix estimé : <x id="INTERPOLATION" equiv-text="{{ getPrixBillet(form.value.depart, form.value.arrivee, form.value.classe) | currency:&apos;XPF&apos;:&apos;code&apos;:&apos;1.0-0&apos; }}"/> </source>
+        <target>Estimated price: <x id="INTERPOLATION"/></target>
+        <note priority="1" from="description">Estimated price message</note>
+      </trans-unit>
+
+      <trans-unit id="8600274456386165618" datatype="html">
+        <source> Valider le billet </source>
+        <target>Validate ticket</target>
+      </trans-unit>
+
+      <trans-unit id="2395680757545155566" datatype="html">
+        <source>Bannière Hyperloop NC</source>
+        <target>Hyperloop NC banner</target>
+        <note from="meaning">Home</note>
+      </trans-unit>
+
+      <trans-unit id="5264363466241591121" datatype="html">
+        <source>Hyperloop NC</source>
+        <target>Hyperloop NC</target>
+        <note from="meaning">Home</note>
+      </trans-unit>
+
+      <trans-unit id="7692531457633166249" datatype="html">
+        <source> Une révolution en marche entre la Grande Terre et les Îles ! </source>
+        <target>A revolution underway between the Mainland and the Islands!</target>
+        <note from="meaning">Home</note>
+      </trans-unit>
+
+      <trans-unit id="2408067791619184458" datatype="html">
+        <source>Trajets &amp; Horaires</source>
+        <target>Routes &amp; Timetables</target>
+        <note from="meaning">Home section title</note>
+      </trans-unit>
+
+      <trans-unit id="4822427366143541486" datatype="html">
+        <source> Consultez les trajets et les horaires disponibles selon votre itinéraire. </source>
+        <target>View routes and schedules available for your itinerary.</target>
+        <note from="meaning">Home section text</note>
+      </trans-unit>
+
+      <trans-unit id="5435819884031291966" datatype="html">
+        <source> Trajets &amp; Horaires </source>
+        <target>Routes &amp; Timetables</target>
+        <note from="meaning">Home button</note>
+      </trans-unit>
+
+      <trans-unit id="6037533683626928806" datatype="html">
+        <source>Classes &amp; Tarifs</source>
+        <target>Classes &amp; Fares</target>
+        <note from="meaning">Home section title</note>
+      </trans-unit>
+
+      <trans-unit id="4775530685157574826" datatype="html">
+        <source> Voir les classes et tarifs </source>
+        <target>View classes &amp; fares</target>
+        <note from="meaning">Home button</note>
+      </trans-unit>
+
+      <trans-unit id="7838809159885932284" datatype="html">
+        <source>Lignes</source>
+        <target>Lines</target>
+        <note from="meaning">Home section title</note>
+      </trans-unit>
+
+      <trans-unit id="2083014890813258367" datatype="html">
+        <source> Accédez aux différentes lignes de notre Hyperloop. </source>
+        <target>Access the different lines of our Hyperloop.</target>
+        <note from="meaning">Home section text</note>
+      </trans-unit>
+
+      <trans-unit id="3476565890761794109" datatype="html">
+        <source> Voir les lignes </source>
+        <target>View the lines</target>
+        <note from="meaning">Home button</note>
+      </trans-unit>
+
+      <trans-unit id="7928162302015882906" datatype="html">
+        <source> Voir les trajets et horaires </source>
+        <target>View routes &amp; schedules</target>
+        <note from="meaning">Home CTA</note>
+      </trans-unit>
+
+      <trans-unit id="1108652947730660066" datatype="html">
+        <source> Hyperloop NC est une initiative de l'Université de la Nouvelle-Calédonie. </source>
+        <target>Hyperloop NC is an initiative of the University of New Caledonia.</target>
+        <note from="meaning">Home footer text</note>
+      </trans-unit>
+
+      <trans-unit id="7684497339268026833" datatype="html">
+        <source>Inverser les villes</source>
+        <target>Swap cities</target>
+      </trans-unit>
+
+      <trans-unit id="4473600179240777245" datatype="html">
+        <source>Horaire</source>
+        <target>Time</target>
+      </trans-unit>
+
+      <trans-unit id="5432512357084354870" datatype="html">
+        <source> Prix pour <x id="INTERPOLATION"/> → <x id="INTERPOLATION_1"/> en <x id="INTERPOLATION_2"/> : </source>
+        <target> Price for <x id="INTERPOLATION"/> → <x id="INTERPOLATION_1"/> in <x id="INTERPOLATION_2"/>: </target>
+      </trans-unit>
+
+      <trans-unit id="6858278227254274135" datatype="html">
+        <source>Sélectionnez une ligne, deux villes et une classe pour voir le prix.</source>
+        <target>Select a line, two cities and a class to see the price.</target>
+      </trans-unit>
+
+      <trans-unit id="8439575129506207749" datatype="html">
+        <source>Trajet détaillé</source>
+        <target>Detailed journey</target>
+      </trans-unit>
+
+
+    </body>
+  </file>
+</xliff>

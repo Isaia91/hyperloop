@@ -1,0 +1,108 @@
+<!-- prix-trajet.html -->
+<div class="container mt-4" [formGroup]="form">
+  <!-- Ligne -->
+  <div class="mb-3">
+    <label class="form-label" i18n>Ligne</label>
+    <select class="form-select" formControlName="ligne" (change)="onLigneChange()">
+      <option value="" i18n>-- Choisir une ligne --</option>
+      <option *ngFor="let ligne of lignes" [value]="ligne.id">{{ ligne.nom }}</option>
+    </select>
+  </div>
+
+  <!-- Villes -->
+  <div class="row">
+    <div class="col-md-6 mb-3">
+      <label class="form-label" i18n>Ville de départ</label>
+      <div class="input-group">
+        <select class="form-select" formControlName="depart" [disabled]="!villes.length">
+          <option value="" i18n>-- Choisir une ville --</option>
+          <option *ngFor="let v of villes" [value]="v">{{ v }}</option>
+        </select>
+        <button
+          class="btn btn-outline-secondary"
+          type="button"
+          (click)="swapCities()"
+          [disabled]="!form.value.depart || !form.value.arrivee"
+          aria-label="Inverser les villes"
+          i18n-aria-label>
+          ⇄
+        </button>
+      </div>
+    </div>
+
+    <div class="col-md-6 mb-3">
+      <label class="form-label" i18n>Ville d'arrivée</label>
+      <select class="form-select" formControlName="arrivee" [disabled]="!villes.length">
+        <option value="" i18n>-- Choisir une ville --</option>
+        <option *ngFor="let v of villes" [value]="v" [disabled]="v === form.value.depart">{{ v }}</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Classe -->
+  <div class="mb-3">
+    <label class="form-label" i18n>Classe</label>
+    <select class="form-select" formControlName="classe">
+      <option value="" i18n>-- Choisir une classe --</option>
+      <option *ngFor="let c of classes" [value]="c.nom">{{ c.nom }}</option>
+    </select>
+  </div>
+
+  <!-- Horaire -->
+  <div class="mb-3">
+    <label class="form-label" i18n>Horaire</label>
+    <select class="form-select" formControlName="horaire" [disabled]="!horaires.length">
+      <option value="" i18n>-- Choisir un horaire --</option>
+      <option *ngFor="let h of horaires" [value]="h">{{ h }}</option>
+    </select>
+  </div>
+
+  <!-- Résultat prix -->
+  <div class="alert" [ngClass]="canQuote ? 'alert-info' : 'alert-secondary'">
+    <ng-container *ngIf="canQuote; else hint">
+      <span i18n="Price line with placeholders">
+        Prix pour {{ form.value.depart }} → {{ form.value.arrivee }} en {{ form.value.classe }} :
+      </span>
+      <strong>
+        {{ prix | currency:'XPF':'code':'1.0-0' }}
+      </strong>
+    </ng-container>
+    <ng-template #hint>
+      <span i18n>Sélectionnez une ligne, deux villes et une classe pour voir le prix.</span>
+    </ng-template>
+  </div>
+
+  <!-- Timeline du trajet -->
+  <div *ngIf="segmentTimeline.length" class="mt-4">
+    <h5 class="mb-3" i18n>Trajet détaillé</h5>
+    <ul class="list-unstyled ms-3">
+      <li
+        *ngFor="let stop of segmentTimeline; let i = index; let last = last"
+        class="position-relative ps-4 pb-3">
+
+        <!-- ligne verticale (sauf pour le dernier point) -->
+        <span
+          *ngIf="!last"
+          class="position-absolute top-0 start-0 h-100 border-start border-secondary"
+          style="left: 10px;">
+        </span>
+
+        <!-- point (vert = départ, rouge = arrivée, bleu = étapes) -->
+        <span
+          class="position-absolute translate-middle rounded-circle"
+          [ngClass]="{
+            'bg-success': i === 0,
+            'bg-danger': last,
+            'bg-primary': i > 0 && !last
+          }"
+          style="width: 12px; height: 12px; left: 10px; top: 6px;">
+        </span>
+
+        <div class="d-flex justify-content-between">
+          <strong>{{ stop.nom }}</strong>
+          <span class="text-muted">{{ stop.heure }}</span>
+        </div>
+      </li>
+    </ul>
+  </div>
+</div>

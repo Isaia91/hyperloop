@@ -1,0 +1,23 @@
+[
+  {
+    "nom": "1ère classe",
+    "prix_km_cfp": 36,
+    "prix_exemple_Noumea_Pouembout": 7303,
+    "description": "Confort maximal avec sièges inclinables, repas inclus, Wi-Fi haut débit.",
+    "image": "assets/images/classes/premiere.jpg"
+  },
+  {
+    "nom": "2ème classe",
+    "prix_km_cfp": 24,
+    "prix_exemple_Noumea_Pouembout": 4869,
+    "description": "Confort standard avec Wi-Fi basique et snacks.",
+    "image": "assets/images/classes/seconde.jpg"
+  },
+  {
+    "nom": "3ème classe",
+    "prix_km_cfp": 12,
+    "prix_exemple_Noumea_Pouembout": 2434,
+    "description": "Voyage économique avec sièges simples.",
+    "image": "assets/images/classes/troisieme.jpg"
+  }
+]

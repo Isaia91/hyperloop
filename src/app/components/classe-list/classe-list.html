@@ -1,0 +1,24 @@
+<div class="container">
+  <div class="row my-5">
+    <div class="col-md-4" *ngFor="let classe of classes">
+      <div class="card h-100 shadow-sm">
+        <img [src]="classe.image" class="card-img-top" [alt]="classe.nom" />
+        <div class="card-body">
+          <h5 class="card-title">{{ classe.nom }}</h5>
+
+          <p class="card-text">{{ classe.description }}</p>
+
+          <p class="fw-bold">
+            <span i18n>Prix/km :</span>
+            {{ classe.prix_km_cfp | currency:'XPF':'code':'1.0-0' }}
+          </p>
+
+          <p class="text-muted" i18n="Example price between two cities">
+            Exemple Nouméa → Pouembout :
+            {{ classe.prix_exemple_Noumea_Pouembout | currency:'XPF':'code':'1.0-0' }}
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

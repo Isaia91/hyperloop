@@ -1,0 +1,86 @@
+<!-- home.component.html -->
+<div class="container text-center my-5">
+  <h1 class="display-3 fw-bold" i18n="Home|App name heading">Hyperloop NC</h1>
+
+  <p class="lead mt-3" i18n="Home|Tagline under the main title">
+    Une révolution en marche entre la Grande Terre et les Îles !
+  </p>
+
+  <img
+    src="assets/images/hyperloop-banner.png"
+    alt="Bannière Hyperloop NC"
+    i18n-alt="Home|Banner image alternative text"
+    class="img-fluid my-4 rounded shadow"
+  >
+
+  <div class="row justify-content-center g-4">
+
+    <!-- Trajets & Horaires -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card h-100 text-center shadow-sm border-primary">
+        <div class="card-body">
+          <div class="mb-3">
+            <i class="bi bi-clock-history fs-1 text-primary" aria-hidden="true"></i>
+          </div>
+          <h5 class="card-title text-primary" i18n="Home section title|Routes and timetables">Trajets &amp; Horaires</h5>
+          <p class="card-text" i18n="Home section text|Explain routes and timetables section">
+            Consultez les trajets et les horaires disponibles selon votre itinéraire.
+          </p>
+          <a routerLink="/lignes" class="btn btn-outline-primary" i18n="Home button|Go to routes and timetables page">
+            Trajets &amp; Horaires
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Classes & Tarifs -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card h-100 text-center shadow-sm border-success">
+        <div class="card-body">
+          <div class="mb-3">
+            <i class="bi bi-ticket-perforated-fill fs-1 text-success" aria-hidden="true"></i>
+          </div>
+          <h5 class="card-title text-success" i18n="Home section title|Classes and fares">Classes &amp; Tarifs</h5>
+          <p class="card-text" i18n="Home section text|Compare travel classes and fares">
+            Comparez les classes de voyage et découvrez les tarifs selon votre itinéraire.
+          </p>
+          <a routerLink="/classes" class="btn btn-outline-success" i18n="Home button|Go to classes and fares page">
+            Voir les classes et tarifs
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lignes -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card h-100 text-center shadow-sm border-warning">
+        <div class="card-body">
+          <div class="mb-3">
+            <i class="bi bi-signpost-2-fill fs-1 text-warning" aria-hidden="true"></i>
+          </div>
+          <h5 class="card-title text-warning" i18n="Home section title|Lines overview">Lignes</h5>
+          <p class="card-text" i18n="Home section text|Access the list of lines">
+            Accédez aux différentes lignes de notre Hyperloop.
+          </p>
+          <a routerLink="/lignes" class="btn btn-outline-warning" i18n="Home button|Go to lines page">
+            Voir les lignes
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a routerLink="/ticket" class="btn btn-primary btn-lg mt-4" i18n="Home CTA|Go to ticket and schedules page">
+    Voir les trajets et horaires
+  </a>
+
+  <div class="row my-3">
+    <app-map></app-map>
+  </div>
+
+  <div class="row">
+    <p class="mt-4" i18n="Home footer text|Attribution line">
+      Hyperloop NC est une initiative de l'Université de la Nouvelle-Calédonie.
+    </p>
+  </div>
+</div>

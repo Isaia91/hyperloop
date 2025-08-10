@@ -1,0 +1,41 @@
+<div class="container">
+  <h1 class="mb-4" i18n>Lignes de transport</h1>
+
+  <!-- Onglets dynamiques -->
+  <ul class="nav nav-tabs mb-3" role="tablist">
+    <li class="nav-item" *ngFor="let ligne of lignes; let i = index">
+      <a
+        class="nav-link"
+        [class.active]="i === selectedTab"
+        (click)="selectedTab = i"
+        role="tab"
+      >
+        {{ ligne.nom }}
+      </a>
+    </li>
+  </ul>
+
+  <!-- Contenu des onglets -->
+  <div class="tab-content">
+    <div *ngFor="let ligne of lignes; let i = index" [hidden]="i !== selectedTab" class="tab-pane active">
+      <h2>{{ ligne.nom }}</h2>
+
+      <div class="row">
+        <div class="col-md-6 col-lg-4 mb-4" *ngFor="let ville of ligne.villes">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">{{ ville.nom }}</h5>
+              <p class="card-text">
+                <strong i18n>Horaires :</strong><br />
+                {{ ville.horaires.join(', ') }}<br />
+                <strong i18n>Jours :</strong><br />
+                {{ ville.jours.join(', ') }}
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>

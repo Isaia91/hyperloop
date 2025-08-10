@@ -1,1 +1,108 @@
+.card-img-top {
+  height: 200px;         /* ou 180px / 220px selon ton design */
+  object-fit: cover;     /* zoom sans déformation */
+}
 /* You can add global styles to this file, and also import other style files */
+/* ----- Base composant ----- */
+:host {
+  display: block;
+}
+
+/* Formulaire: labels et inputs un peu plus aérés */
+.form-label {
+  font-weight: 600;
+  margin-bottom: .35rem;
+}
+
+.form-select,
+.btn {
+  border-radius: .75rem;
+}
+
+/* Bouton swap plus discret au survol */
+.input-group .btn {
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.input-group .btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0,0,0,.08);
+}
+
+/* ----- Alert prix : carte douce ----- */
+.alert {
+  border: 0;
+  border-radius: 1rem;
+  box-shadow: 0 6px 24px rgba(0,0,0,.06);
+}
+.alert-info {
+  background: linear-gradient(180deg, rgba(13,110,253,.10), rgba(13,110,253,.06));
+}
+.alert-secondary {
+  background: linear-gradient(180deg, rgba(108,117,125,.10), rgba(108,117,125,.06));
+}
+
+/* ----- Timeline ----- */
+ul.list-unstyled.ms-3 > li.position-relative {
+  padding-left: 1.75rem;      /* place pour le point */
+  padding-bottom: 1rem;
+}
+
+/* Ligne verticale : c’est le 1er <span> dans chaque <li> (déjà présent dans ton HTML) */
+ul.list-unstyled.ms-3 > li.position-relative > span:first-child {
+  left: 12px !important;      /* recentrer pile sur le point */
+  border-color: rgba(108,117,125,.5) !important; /* gris doux */
+}
+
+/* Point : 2e <span> dans le <li> (déjà présent) */
+ul.list-unstyled.ms-3 > li.position-relative > span:nth-child(2) {
+  width: 12px !important;
+  height: 12px !important;
+  left: 12px !important;
+  top: 8px !important;
+  box-shadow: 0 0 0 4px rgba(13,110,253,.12); /* halo */
+}
+
+/* Couleurs des points (tu utilises déjà bg-success / bg-danger / bg-primary) */
+ul.list-unstyled.ms-3 > li.position-relative:first-child > span:nth-child(2) {
+  box-shadow: 0 0 0 4px rgba(25,135,84,.18);   /* vert halo départ */
+}
+ul.list-unstyled.ms-3 > li.position-relative:last-child > span:nth-child(2) {
+  box-shadow: 0 0 0 4px rgba(220,53,69,.18);  /* rouge halo arrivée */
+}
+
+/* Contenu d’un item (nom + heure) */
+ul.list-unstyled.ms-3 > li.position-relative > div {
+  background: rgba(255,255,255,.75);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(0,0,0,.04);
+  border-radius: .75rem;
+  padding: .5rem .75rem;
+  box-shadow: 0 4px 14px rgba(0,0,0,.05);
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+
+/* Hover sur desktop */
+@media (hover: hover) {
+  ul.list-unstyled.ms-3 > li.position-relative > div:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+    border-color: rgba(13,110,253,.20);
+  }
+}
+
+/* Espacement réduit entre items sur petits écrans */
+@media (max-width: 575.98px) {
+  ul.list-unstyled.ms-3 > li.position-relative {
+    padding-bottom: .65rem;
+  }
+  ul.list-unstyled.ms-3 > li.position-relative > div {
+    padding: .45rem .6rem;
+  }
+}
+
+.leaflet-control-layers-toggle {
+  background-image: url("/assets/images/leaflet/layers.png") !important;
+}
+.leaflet-retina .leaflet-control-layers-toggle {
+  background-image: url("/assets/images/leaflet/layers-2x.png") !important;
+}

@@ -1,0 +1,35 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="/" i18n>Hyperloop</a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+      i18n-aria-label
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" i18n>Accueil</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/classes" routerLinkActive="active" i18n>Classes et tarifs</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/lignes" routerLinkActive="active" i18n>Ligne</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/ticket" routerLinkActive="active" i18n>Ticket</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
